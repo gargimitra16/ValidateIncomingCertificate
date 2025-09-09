@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "IXDuOGmxogw=",
+  "success": true,
+  "projectFilePath": "d:\\clientauthEKUHandler\\ValidateIncomingCertificate\\ValidateIncomingCertificate.csproj",
+  "expectedPackageFiles": [
+    "D:\\NUGET_PACKAGES\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "D:\\NUGET_PACKAGES\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "D:\\NUGET_PACKAGES\\swashbuckle.aspnetcore\\6.5.0\\swashbuckle.aspnetcore.6.5.0.nupkg.sha512",
+    "D:\\NUGET_PACKAGES\\swashbuckle.aspnetcore.swagger\\6.5.0\\swashbuckle.aspnetcore.swagger.6.5.0.nupkg.sha512",
+    "D:\\NUGET_PACKAGES\\swashbuckle.aspnetcore.swaggergen\\6.5.0\\swashbuckle.aspnetcore.swaggergen.6.5.0.nupkg.sha512",
+    "D:\\NUGET_PACKAGES\\swashbuckle.aspnetcore.swaggerui\\6.5.0\\swashbuckle.aspnetcore.swaggerui.6.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
